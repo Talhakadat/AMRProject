@@ -1,0 +1,28 @@
+# colcon
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.ipynb_checkpoints/
+
+# Editörler / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Veri ve büyük dosyalar
+*.db3
+*.mcap
+rosbags/
+*.onnx
+*.engine
+*.pt
+datasets/
+# Isaac Sim önbellek
+*.usd.bak
